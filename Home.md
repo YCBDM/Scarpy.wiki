@@ -1,0 +1,3 @@
+Welcome to the Scarpy wiki!
+
+爬虫中心是从特定的网站将数据爬取下来后存入ES,将页面里面的媒体资源存入FastDFS后替换掉源网页中的地址为FastDFS的地址，最后再将替换后的传给kafka
